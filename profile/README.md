@@ -1,10 +1,33 @@
-<div align="center">
+ <div align="center">
 
-<img src="./logo.png" height="450">
+<img src="./leoxy-ebi.png" height="220">
 
-  <h1>Leoxy</h1>
+# Building lightweight developer tools
 
-  <p><strong>A lightweight, on-demand proxy for small projects and development environments.</strong></p>
+**Small tools. Simple workflows. Serious engineering.**
 
-  <p>LX-2 routes HTTP, WebSocket, GraphQL, TCP, and UDP traffic to configurable upstream servers.</p>
+We build focused tools that make development workflows simpler without losing sight of performance, reliability, and solid engineering.
+
 </div>
+
+## Projects
+
+### [Leoxy](https://github.com/elrefai99/Leoxy)
+
+A lightweight, on-demand reverse proxy for small projects and development environments.
+
+Leoxy helps teams route application traffic through a simple, configurable proxy, supporting HTTP, WebSocket, GraphQL, TCP, and UDP.
+
+**Built for:** simplifying local development and internal team workflows, with performance and reliability in mind.
+
+### [EBI](https://github.com/elrefai99/EBI)
+
+A lightweight, Container runtime for local development.
+
+EBI aims to make running and managing containers simpler across Linux and Windows, using WSL2 as the Linux container environment on Windows.
+
+**Built for:** experimenting with a focused container development workflow, while keeping Docker as the production deployment solution.
+
+---
+
+<p align="center">Focused tools. Practical engineering. Built for developers.</p>
