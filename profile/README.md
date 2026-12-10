@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="_static/leoxy-ebi.png" height="400">
+<img src="./leoxy-ebi.png" height="400">
 
 # Building lightweight developer tools
 
